@@ -1,0 +1,26 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+.env.local
+
+# Minecraft Forge
+forge-mdk/.gradle/
+forge-mdk/build/
+forge-mdk/run/
+*.class
+*.jar
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Unnecessary files/folders
+jdk8/
+jdk8.zip
+src.zip
+jar file/
+forge-mdk.zip

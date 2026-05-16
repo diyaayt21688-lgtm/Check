@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "staffchecker",
+    "name": "Staff Checker",
+    "description": "Monitors staff members online/vanished/offline status with a Right Shift GUI.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "authorList": ["Dimi"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

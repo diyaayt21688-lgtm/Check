@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "cloudflared": "^0.7.1",
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mineflayer": "^4.35.0"
+  },
+  "name": "bot-(1)",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bot4.js",
+  "scripts": {
+    "start": "node start_all.js",
+    "bot": "node bot4.js",
+    "koth": "node koth_schedule.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
